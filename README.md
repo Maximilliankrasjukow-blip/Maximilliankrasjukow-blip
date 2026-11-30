@@ -23,7 +23,7 @@ Elquira erledigt wiederkehrende Büroarbeit von Anfang bis Ende – wie ein zus�
 - Daten der Firma bleiben bei der Firma
 
 ### Download
-Die aktuelle Windows-App finden Sie unter [Releases](https://github.com/Maximilliankrasjukow-blip/cyberflow/releases/latest) oder auf [elquira.com](https://elquira.com).
+Die aktuelle Windows-App finden Sie unter [Releases](https://github.com/Maximilliankrasjukow-blip/elquira/releases/latest) oder auf [elquira.com](https://elquira.com).
 
 ---
 <p align="center">Made in Switzerland</p>
